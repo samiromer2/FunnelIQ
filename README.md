@@ -16,11 +16,11 @@ Lead → Contacted → Deal closed → First sale → Revenue
 
 ## Team
 
-| | Role (proposed rotation) |
+| | Role |
 |---|---|
-| **Rebal** | Data cleaning + validation |
-| **Samir Omer** | Data model + SQL analysis |
-| **Samriti** | Power BI dashboard + report |
+| **Samir Omer** | Data collection + Power BI dashboard + report |
+| **Samriti** | Data cleaning + validation |
+| **Rebal** | Data model + SQL analysis |
 
 Same team and way of working as [SupplyChainIQ](https://github.com/mallick-rebal/SupplyChain_Analysis): Raw → Clean → Model → Analyze → Act, with pull requests, reviews and reconciled totals (Python = SQL = Power BI).
 
@@ -30,11 +30,11 @@ Same team and way of working as [SupplyChainIQ](https://github.com/mallick-rebal
 FunnelIQ/
 ├── docs/            project idea + PROJECT_PLAN.md
 ├── PitchDeck/       team pitch deck
-├── data/            raw/ (gitignored, see data/README.md) · cleaned/
-├── Clean/           Rebal: profiling, cleaning rules, validation
-├── Model/           Samir: star schema (DuckDB), reconciliation checks
-├── Analyze/         Samir: SQL per question, findings
-└── Business Act/    Samriti: Power BI dashboard + report
+├── data/            Samir: raw/ (gitignored, see data/README.md) · cleaned/
+├── Clean/           Samriti: profiling, cleaning rules, validation
+├── Model/           Rebal: star schema (DuckDB), reconciliation checks
+├── Analyze/         Rebal: SQL per question, findings
+└── Business Act/    Samir: Power BI dashboard + report
 ```
 
 Get the data: `python scripts/download_data.py`
@@ -53,6 +53,6 @@ Get the data: `python scripts/download_data.py`
 - [ ] Dataset: A (Olist marketing funnel + e-commerce, recommended and downloaded), B (CRM sales pipeline) or C (Google Merchandise Store)
 - [ ] The four data findings in [`docs/PROJECT_PLAN.md`](docs/PROJECT_PLAN.md#things-the-data-changes-about-the-original-idea)
 - [ ] Project name
-- [ ] Role rotation
+- [x] Role rotation: Samir collection + Power BI, Samriti cleaning, Rebal model + SQL
 - [ ] Start date
 - [ ] Teaser LinkedIn post

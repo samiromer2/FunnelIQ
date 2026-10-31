@@ -88,11 +88,12 @@ Reused from SupplyChainIQ (this is a strength, not a shortcut):
 
 From Meeting 1: *each person avoids repeating their last project role.* Proposal:
 
-| Stage | SupplyChainIQ | Funnel project (proposal) |
+| Stage | SupplyChainIQ | FunnelIQ (agreed) |
 |---|---|---|
-| Clean + validate | Samir | **Rebal** |
-| Model + SQL analysis | Samriti | **Samir** |
-| Power BI + report | Rebal | **Samriti** |
+| Data collection | — | **Samir** |
+| Clean + validate | Samir | **Samriti** |
+| Model + SQL analysis | Samriti | **Rebal** |
+| Power BI + report | Rebal | **Samir** |
 
 After two projects, each of us can say on a CV and in interviews: *"I've owned cleaning, modelling and BI on real team projects."* That's a strong recruiter story.
 
@@ -104,14 +105,14 @@ Same format rules as the SupplyChainIQ series: hook in the first 2 lines, real n
 
 | # | Step | Author | Working hook |
 |---|---|---|---|
-| 0 | Teaser (optional) | Samir | "We just finished an operations project. Next, we're following the money: from first lead to revenue." |
-| 1 | Kickoff | Samriti | "Most funnels end at 'deal closed'. Ours keeps going: did that customer ever actually buy anything?" |
-| 2 | Clean | Rebal | "[N] leads, [N] tables, two languages: what cleaning a sales funnel looked like." |
-| 3 | Clean (finding) | Rebal | A surprising data issue found during profiling (like the "fake 60% drop" post) |
-| 4 | Model | Samir | "A funnel isn't one table: how we modelled leads, deals and orders together." |
-| 5 | Analyze: funnel + speed | Samir | "[X]% of leads never made it past [stage]. Here's where they dropped." |
-| 6 | Analyze: reps + channels | Samir | "The rep with the most deals wasn't the best rep, once we compared like with like." |
-| 7 | Act | Samriti | "Six pages, one question each: the funnel dashboard." |
+| 0 | Teaser (optional) | Rebal | "We just finished an operations project. Next, we're following the money: from first lead to revenue." |
+| 1 | Kickoff | Samir | "Most funnels end at 'deal closed'. Ours keeps going: did that customer ever actually buy anything?" |
+| 2 | Clean | Samriti | "[N] leads, [N] tables, two languages: what cleaning a sales funnel looked like." |
+| 3 | Clean (finding) | Samriti | A surprising data issue found during profiling (like the "fake 60% drop" post) |
+| 4 | Model | Rebal | "A funnel isn't one table: how we modelled leads, deals and orders together." |
+| 5 | Analyze: funnel + speed | Rebal | "[X]% of leads never made it past [stage]. Here's where they dropped." |
+| 6 | Analyze: reps + channels | Rebal | "The rep with the most deals wasn't the best rep, once we compared like with like." |
+| 7 | Act | Samir | "Six pages, one question each: the funnel dashboard." |
 | 8a–c | Release | All three | One final post each, the same week |
 
 **Timing:** start this series only after the SupplyChainIQ final posts are out, so the two series don't compete for attention. The teaser (post 0) can bridge them: it shows a team that ships one project and moves straight to the next.
@@ -131,7 +132,7 @@ Same format rules as the SupplyChainIQ series: hook in the first 2 lines, real n
 
 - [ ] Dataset: A (Olist, recommended), B (CRM pipeline) or C (GA4)?
 - [ ] Project name, e.g. **FunnelIQ**, **LeadToRevenue** or **PipelineIQ** (FunnelIQ matches SupplyChainIQ)
-- [ ] Role rotation as proposed in §7?
+- [x] Role rotation as in §7 (updated 2026-10-30)
 - [ ] Start date: right after the SupplyChainIQ release, or in parallel?
 - [ ] New repo (recommended: one project per repo, like SupplyChain_Analysis), and whose GitHub account hosts it?
 - [ ] Do we publish the teaser (post 0)?

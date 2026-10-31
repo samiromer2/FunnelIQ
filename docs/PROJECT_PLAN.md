@@ -10,18 +10,19 @@ Internal working plan. The public overview is in the [README](../README.md). The
 
 | Stage | Folder | Owner | Output |
 |---|---|---|---|
-| Clean + validate | `Clean/` → `data/cleaned/` | Rebal | Cleaned funnel + order tables, data dictionary, control totals |
-| Model | `Model/` | Samir | Star schema (DuckDB), reconciliation checks |
-| Analyze | `Analyze/` | Samir | SQL analyses for the six questions, findings |
-| Act | `Business Act/` | Samriti | 6-page Power BI dashboard + report |
+| Collect | `data/raw/`, `scripts/` | Samir | Raw data downloaded, sources and first checks documented |
+| Clean + validate | `Clean/` → `data/cleaned/` | Samriti | Cleaned funnel + order tables, data dictionary, control totals |
+| Model | `Model/` | Rebal | Star schema (DuckDB), reconciliation checks |
+| Analyze | `Analyze/` | Rebal | SQL analyses for the six questions, findings |
+| Act | `Business Act/` | Samir | 6-page Power BI dashboard + report |
 
-Nobody repeats their last role. **Shared by everyone:** data-quality decisions, code review, QA, README, business recommendations, final demo.
+Nobody repeats their last role (SupplyChainIQ: Samir cleaned, Samriti modelled, Rebal built Power BI). **Shared by everyone:** data-quality decisions, code review, QA, README, business recommendations, final demo.
 
 ## Pipeline
 
 ```
-RAW  →  CLEAN  →  MODEL  →  ANALYZE  →  ACT
-data/raw   Clean/     Model/     Analyze/    Business Act/
+COLLECT  →  CLEAN  →  MODEL  →  ANALYZE  →  ACT
+data/raw     Clean/     Model/     Analyze/    Business Act/
 ```
 
 ## Folder structure
@@ -33,14 +34,14 @@ FunnelIQ/
 │   ├── project_idea.md       original pitch document
 │   └── PROJECT_PLAN.md       this file
 ├── PitchDeck/                team pitch deck (+ meeting notes)
-├── data/
+├── data/                     Samir: collection
 │   ├── README.md             sources, files, row counts, join path
 │   ├── raw/                  downloaded CSVs (gitignored)
 │   └── cleaned/              Clean stage output + control_totals.json
-├── Clean/                    Rebal: profiling, rules, pipeline, validation
-├── Model/                    Samir: star schema SQL, checks, exported tables
-├── Analyze/                  Samir: SQL per question, findings.md
-└── Business Act/             Samriti: Power BI file, report, screenshots
+├── Clean/                    Samriti: profiling, rules, pipeline, validation
+├── Model/                    Rebal: star schema SQL, checks, exported tables
+├── Analyze/                  Rebal: SQL per question, findings.md
+└── Business Act/             Samir: Power BI file, report, screenshots
 ```
 
 Each stage folder has a `README.md` with its plan, handoff contract and open decisions.
@@ -86,7 +87,7 @@ Found while downloading (2026-10-30). The team should agree on these at the kick
 ## Team decisions (to confirm at kickoff)
 
 - [ ] Dataset A confirmed
-- [ ] Role rotation as above
+- [x] Role rotation as above
 - [ ] **No rows are deleted.** Problems get flag columns, the team agrees which KPIs filter them.
 - [ ] Revenue definition: `price` (item revenue to the seller) vs `price + freight_value` vs `payment_value`
 - [ ] Observation window for "did the seller sell?" (e.g. sellers need ≥ 60 days of order data after `won_date`)

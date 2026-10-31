@@ -1,6 +1,6 @@
 # Analyze — SQL analysis stage
 
-Owner: **Samir** · Input: the star schema in `Model/` · Output: `findings.md` + query results for Power BI
+Owner: **Rebal** · Input: the star schema in `Model/` · Output: `findings.md` + query results for Power BI
 
 Every SQL file starts with a header:
 
@@ -32,7 +32,7 @@ Every SQL file starts with a header:
 | q15 | 05 After the deal | Top categories sold by closed sellers | join to category |
 | q16 | 06 Priority | **Priority score** per origin × segment: volume × conversion × revenue per lead, ranked | normalisation + `RANK()` |
 
-q16 feeds Samriti's **Focus Next Quarter** page. Agree on the formula early.
+q16 feeds Samir's **Focus Next Quarter** page. Agree on the formula early.
 
 ## Things to remember
 

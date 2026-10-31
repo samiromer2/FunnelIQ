@@ -1,6 +1,6 @@
 # Business Act — Power BI + report stage
 
-Owner: **Samriti** · Input: exported star schema in `Model/output/` + KPI definitions in `Model/README.md`
+Owner: **Samir** · Input: exported star schema in `Model/output/` + KPI definitions in `Model/README.md`
 
 ## Dashboard pages (draft: one question per page)
 

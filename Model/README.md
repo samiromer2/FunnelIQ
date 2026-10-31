@@ -1,6 +1,6 @@
 # Model — Star schema stage
 
-Owner: **Samir** · Upstream: Rebal (Clean) · Downstream: Samriti (Power BI)
+Owner: **Rebal** · Upstream: Samriti (Clean) · Downstream: Samir (Power BI)
 
 Input: `data/cleaned/leads_clean` + `order_items_clean` + `control_totals.json`. Engine: **DuckDB** (reads Parquet directly, no server, SQL files live in the repo).
 
@@ -35,7 +35,7 @@ erDiagram
 - Every FK joins to a dimension row (or is an allowed null for unclosed leads)
 - Conversion %, sellers with sale, revenue = control totals
 
-## KPI definitions (draft, agree with Samriti so DAX matches)
+## KPI definitions (draft, agree with Samir so DAX matches)
 
 | KPI | Definition |
 |---|---|
@@ -52,7 +52,7 @@ erDiagram
 ```
 Model/
   README.md         ← this file
-  handoff_plan.md   from Rebal: what the cleaned tables contain
+  handoff_plan.md   from Samriti: what the cleaned tables contain
   sql/              00_staging … dims … facts
   checks/           reconciliation.sql
   output/           exported tables for Power BI
@@ -61,5 +61,5 @@ Model/
 ## Open decisions
 
 - [ ] SDR as its own dimension, or a column on `fact_funnel`
-- [ ] Parquet or CSV export for Samriti
+- [ ] Parquet or CSV export for Samir
 - [ ] Observation window threshold (from Clean R09)
