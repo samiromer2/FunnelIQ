@@ -19,8 +19,8 @@ Lead → Deal closed → First sale → Revenue
 | | Role |
 |---|---|
 | **Samir Omer** | Data collection + Power BI dashboard + report |
-| **Samriti** | TBD |
-| **Rebal** | TBD |
+| **Samriti** | Data Cleaning |
+| **Rebal** | SQL Analysis |
 
 Same team and way of working as [SupplyChainIQ](https://github.com/mallick-rebal/SupplyChain_Analysis): Raw → Clean → Model → Analyze → Act, with pull requests, reviews and reconciled totals (Python = SQL = Power BI).
 
