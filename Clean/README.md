@@ -1,17 +1,17 @@
 # Clean — Data cleaning stage
 
-Owner: **Samriti** · Upstream: Samir (data collection) · Downstream: Rebal (star schema + SQL) → Samir (Power BI)
+Owner: **TBD** · Upstream: Samir (data collection) · Downstream: Model owner, TBD (star schema + SQL) → Samir (Power BI)
 
 ## Handoff contract
 
 | Output | Path | For |
 |---|---|---|
-| Cleaned leads (one row per MQL, closed-deal columns joined on) | `data/cleaned/leads_clean.parquet` (+ `.csv`) | Rebal's `fact_funnel` |
-| Cleaned order items from closed sellers | `data/cleaned/order_items_clean.parquet` (+ `.csv`) | Rebal's `fact_orders` |
+| Cleaned leads (one row per MQL, closed-deal columns joined on) | `data/cleaned/leads_clean.parquet` (+ `.csv`) | Model's `fact_funnel` |
+| Cleaned order items from closed sellers | `data/cleaned/order_items_clean.parquet` (+ `.csv`) | Model's `fact_orders` |
 | Control totals | `data/cleaned/control_totals.json` | Reconciliation: Python = SQL = Power BI |
 | Column definitions | `Clean/data_dictionary.md` | Everyone |
 | Cleaning plan + report | `Clean/cleaning_rules.md`, `Clean/cleaning_report.md` | Everyone / README |
-| Handoff notes | `Model/handoff_plan.md` | Rebal |
+| Handoff notes | `Model/handoff_plan.md` | Model owner |
 
 Two tables, not one: leads and orders have different grains (one lead vs one order item), so flattening them would duplicate leads.
 

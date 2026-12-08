@@ -11,7 +11,7 @@
 Most funnel analyses stop at "deal closed". FunnelIQ follows the customer one step further: did that deal ever turn into actual sales?
 
 ```
-Lead → Contacted → Deal closed → First sale → Revenue
+Lead → Deal closed → First sale → Revenue
 ```
 
 ## Team
@@ -19,8 +19,8 @@ Lead → Contacted → Deal closed → First sale → Revenue
 | | Role |
 |---|---|
 | **Samir Omer** | Data collection + Power BI dashboard + report |
-| **Samriti** | Data cleaning + validation |
-| **Rebal** | Data model + SQL analysis |
+| **Samriti** | TBD |
+| **Rebal** | TBD |
 
 Same team and way of working as [SupplyChainIQ](https://github.com/mallick-rebal/SupplyChain_Analysis): Raw → Clean → Model → Analyze → Act, with pull requests, reviews and reconciled totals (Python = SQL = Power BI).
 
@@ -31,9 +31,9 @@ FunnelIQ/
 ├── docs/            project idea + PROJECT_PLAN.md
 ├── PitchDeck/       team pitch deck
 ├── data/            Samir: raw/ (gitignored, see data/README.md) · cleaned/
-├── Clean/           Samriti: profiling, cleaning rules, validation
-├── Model/           Rebal: star schema (DuckDB), reconciliation checks
-├── Analyze/         Rebal: SQL per question, findings
+├── Clean/           TBD: profiling, cleaning rules, validation
+├── Model/           TBD: star schema (DuckDB), reconciliation checks
+├── Analyze/         TBD: SQL per question, findings
 └── Business Act/    Samir: Power BI dashboard + report
 ```
 
@@ -53,6 +53,6 @@ Get the data: `python scripts/download_data.py`
 - [ ] Dataset: A (Olist marketing funnel + e-commerce, recommended and downloaded), B (CRM sales pipeline) or C (Google Merchandise Store)
 - [ ] The four data findings in [`docs/PROJECT_PLAN.md`](docs/PROJECT_PLAN.md#things-the-data-changes-about-the-original-idea)
 - [ ] Project name
-- [x] Role rotation: Samir collection + Power BI, Samriti cleaning, Rebal model + SQL
+- [ ] Roles: Samir collection + Power BI; owners for Clean and Model + SQL still to assign (Samriti, Rebal)
 - [ ] Start date
 - [ ] Teaser LinkedIn post

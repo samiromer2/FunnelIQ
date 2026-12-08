@@ -1,6 +1,6 @@
 # Model — Star schema stage
 
-Owner: **Rebal** · Upstream: Samriti (Clean) · Downstream: Samir (Power BI)
+Owner: **TBD** · Upstream: Clean owner (TBD) · Downstream: Samir (Power BI)
 
 Input: `data/cleaned/leads_clean` + `order_items_clean` + `control_totals.json`. Engine: **DuckDB** (reads Parquet directly, no server, SQL files live in the repo).
 
@@ -26,7 +26,7 @@ erDiagram
 | `dim_lead_source` | 1 row per `origin` (~11) | `origin` | |
 | `dim_rep` | 1 row per SR (22) | `sr_id` | SDRs (32) as a second role dimension or a column; decide in build |
 | `dim_segment` | 1 row per segment (33) × lead type | `business_segment`, `lead_type`, `business_type` | |
-| `dim_seller` | 1 row per closed seller (842) | `seller_id`, state, city | Only 380 appear in the sellers table |
+| `dim_seller` | 1 row per closed seller (842) | `seller_id`, state, city | Only 380 appear in the sellers table (the same 380 that have order items) |
 | `dim_product_category` | 1 row per category | English name | |
 
 ## Checks (`checks/`)
@@ -52,7 +52,7 @@ erDiagram
 ```
 Model/
   README.md         ← this file
-  handoff_plan.md   from Samriti: what the cleaned tables contain
+  handoff_plan.md   from Clean: what the cleaned tables contain
   sql/              00_staging … dims … facts
   checks/           reconciliation.sql
   output/           exported tables for Power BI

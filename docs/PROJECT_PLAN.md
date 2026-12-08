@@ -11,9 +11,9 @@ Internal working plan. The public overview is in the [README](../README.md). The
 | Stage | Folder | Owner | Output |
 |---|---|---|---|
 | Collect | `data/raw/`, `scripts/` | Samir | Raw data downloaded, sources and first checks documented |
-| Clean + validate | `Clean/` → `data/cleaned/` | Samriti | Cleaned funnel + order tables, data dictionary, control totals |
-| Model | `Model/` | Rebal | Star schema (DuckDB), reconciliation checks |
-| Analyze | `Analyze/` | Rebal | SQL analyses for the six questions, findings |
+| Clean + validate | `Clean/` → `data/cleaned/` | TBD | Cleaned funnel + order tables, data dictionary, control totals |
+| Model | `Model/` | TBD | Star schema (DuckDB), reconciliation checks |
+| Analyze | `Analyze/` | TBD | SQL analyses for the six questions, findings |
 | Act | `Business Act/` | Samir | 6-page Power BI dashboard + report |
 
 Nobody repeats their last role (SupplyChainIQ: Samir cleaned, Samriti modelled, Rebal built Power BI). **Shared by everyone:** data-quality decisions, code review, QA, README, business recommendations, final demo.
@@ -38,9 +38,9 @@ FunnelIQ/
 │   ├── README.md             sources, files, row counts, join path
 │   ├── raw/                  downloaded CSVs (gitignored)
 │   └── cleaned/              Clean stage output + control_totals.json
-├── Clean/                    Samriti: profiling, rules, pipeline, validation
-├── Model/                    Rebal: star schema SQL, checks, exported tables
-├── Analyze/                  Rebal: SQL per question, findings.md
+├── Clean/                    TBD: profiling, rules, pipeline, validation
+├── Model/                    TBD: star schema SQL, checks, exported tables
+├── Analyze/                  TBD: SQL per question, findings.md
 └── Business Act/             Samir: Power BI file, report, screenshots
 ```
 
@@ -87,7 +87,7 @@ Found while downloading (2026-10-30). The team should agree on these at the kick
 ## Team decisions (to confirm at kickoff)
 
 - [ ] Dataset A confirmed
-- [x] Role rotation as above
+- [ ] Assign Clean and Model + SQL owners (Samriti, Rebal)
 - [ ] **No rows are deleted.** Problems get flag columns, the team agrees which KPIs filter them.
 - [ ] Revenue definition: `price` (item revenue to the seller) vs `price + freight_value` vs `payment_value`
 - [ ] Observation window for "did the seller sell?" (e.g. sellers need ≥ 60 days of order data after `won_date`)

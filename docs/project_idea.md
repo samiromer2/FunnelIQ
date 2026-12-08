@@ -45,9 +45,9 @@ We need public data with funnel **stages**, preferably **sales agents**, and ide
 | # | Area | Question | Key metrics |
 |---|---|---|---|
 | 01 | Funnel | Where in the funnel do we lose the most leads? | Conversion at each stage, drop-off % |
-| 02 | Speed | How long does it take to close a deal, and does speed matter? | Days to close, win rate by speed band |
+| 02 | Speed | How long does it take to close a deal, and does speed matter? | Days to close, seller activation % by speed band (only closed deals have dates) |
 | 03 | Channels | Which lead sources bring leads that actually close? | Win rate and revenue per lead, by origin |
-| 04 | Sales reps | Which reps close best, fairly compared on similar leads? | Win rate, deals, revenue per rep, adjusted for lead mix |
+| 04 | Sales reps | Whose closed sellers actually become active, fairly compared on similar leads? | Deals, activation %, revenue per deal, days to close, adjusted for lead mix (no rep win rate: reps only exist on closed deals) |
 | 05 | After the deal | Do closed sellers actually sell? Which segments bring revenue? | Sellers with ≥1 sale, revenue per closed deal, time to first sale |
 | 06 | Priority | Where should sales and marketing focus next quarter? | Volume × conversion × revenue score |
 
@@ -91,11 +91,11 @@ From Meeting 1: *each person avoids repeating their last project role.* Proposal
 | Stage | SupplyChainIQ | FunnelIQ (agreed) |
 |---|---|---|
 | Data collection | — | **Samir** |
-| Clean + validate | Samir | **Samriti** |
-| Model + SQL analysis | Samriti | **Rebal** |
+| Clean + validate | Samir | TBD |
+| Model + SQL analysis | Samriti | TBD |
 | Power BI + report | Rebal | **Samir** |
 
-After two projects, each of us can say on a CV and in interviews: *"I've owned cleaning, modelling and BI on real team projects."* That's a strong recruiter story.
+After two projects, each of us will have owned two different stages on real team projects, which makes a strong CV and interview story.
 
 Shared by everyone, as before: data-quality decisions, code review, QA, README, recommendations, demo.
 
@@ -105,13 +105,13 @@ Same format rules as the SupplyChainIQ series: hook in the first 2 lines, real n
 
 | # | Step | Author | Working hook |
 |---|---|---|---|
-| 0 | Teaser (optional) | Rebal | "We just finished an operations project. Next, we're following the money: from first lead to revenue." |
+| 0 | Teaser (optional) | TBD | "We just finished an operations project. Next, we're following the money: from first lead to revenue." |
 | 1 | Kickoff | Samir | "Most funnels end at 'deal closed'. Ours keeps going: did that customer ever actually buy anything?" |
-| 2 | Clean | Samriti | "[N] leads, [N] tables, two languages: what cleaning a sales funnel looked like." |
-| 3 | Clean (finding) | Samriti | A surprising data issue found during profiling (like the "fake 60% drop" post) |
-| 4 | Model | Rebal | "A funnel isn't one table: how we modelled leads, deals and orders together." |
-| 5 | Analyze: funnel + speed | Rebal | "[X]% of leads never made it past [stage]. Here's where they dropped." |
-| 6 | Analyze: reps + channels | Rebal | "The rep with the most deals wasn't the best rep, once we compared like with like." |
+| 2 | Clean | TBD | "[N] leads, [N] tables, two languages: what cleaning a sales funnel looked like." |
+| 3 | Clean (finding) | TBD | A surprising data issue found during profiling (like the "fake 60% drop" post) |
+| 4 | Model | TBD | "A funnel isn't one table: how we modelled leads, deals and orders together." |
+| 5 | Analyze: funnel + speed | TBD | "[X]% of leads never made it past [stage]. Here's where they dropped." |
+| 6 | Analyze: reps + channels | TBD | "The rep with the most deals wasn't the best rep, once we compared like with like." |
 | 7 | Act | Samir | "Six pages, one question each: the funnel dashboard." |
 | 8a–c | Release | All three | One final post each, the same week |
 
@@ -132,7 +132,7 @@ Same format rules as the SupplyChainIQ series: hook in the first 2 lines, real n
 
 - [ ] Dataset: A (Olist, recommended), B (CRM pipeline) or C (GA4)?
 - [ ] Project name, e.g. **FunnelIQ**, **LeadToRevenue** or **PipelineIQ** (FunnelIQ matches SupplyChainIQ)
-- [x] Role rotation as in §7 (updated 2026-10-30)
+- [ ] Roles: assign Clean and Model + SQL owners (§7)
 - [ ] Start date: right after the SupplyChainIQ release, or in parallel?
 - [ ] New repo (recommended: one project per repo, like SupplyChain_Analysis), and whose GitHub account hosts it?
 - [ ] Do we publish the teaser (post 0)?

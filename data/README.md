@@ -1,6 +1,6 @@
 # Data
 
-Owner (collection): **Samir**. Cleaning: Samriti.
+Owner (collection): **Samir**. Cleaning: TBD.
 
 Raw CSVs are **not committed** (about 125 MB). To get them, run this from the repo root:
 
@@ -38,5 +38,5 @@ MQL (mql_id) ──► closed deal (mql_id, seller_id) ──► order_items (se
 ## First checks (not cleaning yet, just facts)
 
 - All 842 closed deals match a lead (`mql_id`). Lead-to-deal conversion is **10.5%**.
-- Only **380 of 842** closed sellers (45%) appear in `order_items`. That's the "do closed sellers actually sell?" story (Q05), but it's also a **date-window issue**: leads run from 2017-06 to 2018-05 and deals close up to 2018-11, while orders stop at 2018-10. Samriti should check this during cleaning before it goes into a post.
+- Only **380 of 842** closed sellers (45%) appear in `order_items`. That's the "do closed sellers actually sell?" story (Q05), but it's also a **date-window issue**: leads run from 2017-06 to 2018-05 and deals close up to 2018-11, while orders effectively stop in Aug 2018 (the last order is 2018-10-17, but Sep–Oct 2018 have only 20 orders). The Clean owner should check this during cleaning before it goes into a post.
 - `origin` (lead source) has 60 nulls plus 1,099 `unknown`. Decide whether to merge them.
