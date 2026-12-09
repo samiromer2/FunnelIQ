@@ -1,6 +1,6 @@
 # Analyze — SQL analysis stage
 
-Owner: **TBD** · Input: the star schema in `Model/` · Output: `findings.md` + query results for Power BI
+Owner: **Rebal** · Input: the star schema in `Model/` · Output: `findings.md` + query results for Power BI
 
 Every SQL file starts with a header:
 

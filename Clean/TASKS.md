@@ -1,4 +1,4 @@
-# Cleaning tasks — owner TBD
+# Cleaning tasks — Samriti
 
 Move to the GitHub board when ready (Backlog → Ready → In Progress → Review → Done).
 Rule IDs refer to [cleaning_rules.md](cleaning_rules.md).
@@ -15,9 +15,9 @@ Rule IDs refer to [cleaning_rules.md](cleaning_rules.md).
 - [ ] Join coverage: MQL → deal → seller → order items
 - [ ] Confirm the first checks in `data/README.md` and fill rows affected in `cleaning_rules.md`
 
-## Early handoff (unblocks the Model owner)
+## Early handoff (unblocks Samir's model)
 - [ ] **v0** files: R01, R02, R08 (dates parsed, nulls labelled, categories translated)
-- [ ] Tell the Model owner the v0 is ready
+- [ ] Tell Samir the v0 is ready
 
 ## Cleaning
 - [ ] R01–R03 dates and close time
@@ -32,11 +32,11 @@ Rule IDs refer to [cleaning_rules.md](cleaning_rules.md).
 - [ ] Keys unique (`mql_id`, `order_id` + `order_item_id`)
 - [ ] Every deal matches a lead; flags are boolean; dates in expected windows
 - [ ] Control totals: leads, deals, conversion %, sellers with ≥1 sale, revenue (all / excl. canceled / within window)
-- [ ] Share control totals with the Model owner and Samir
+- [ ] Share control totals with Samir and Rebal
 
 ## Docs + handoff
 - [ ] `data_dictionary.md`
 - [ ] `cleaning_report.md`
-- [ ] `Model/handoff_plan.md` (what the Model owner receives, things to know before SQL)
+- [ ] `Model/handoff_plan.md` (what Samir receives, things to know before SQL)
 - [ ] PR for review
-- [ ] LinkedIn posts 2 and 3
+- [ ] LinkedIn posts 2 and 3 (Jan 7 and Jan 12, see `docs/POST_TIMELINE.md`); merge by **Wed Jan 6**

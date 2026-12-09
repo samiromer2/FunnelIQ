@@ -1,6 +1,6 @@
 # Model — Star schema stage
 
-Owner: **TBD** · Upstream: Clean owner (TBD) · Downstream: Samir (Power BI)
+Owner: **Samir** · Upstream: Samriti (Clean) · Downstream: Rebal (SQL analysis) → Samir (Power BI)
 
 Input: `data/cleaned/leads_clean` + `order_items_clean` + `control_totals.json`. Engine: **DuckDB** (reads Parquet directly, no server, SQL files live in the repo).
 
@@ -35,7 +35,7 @@ erDiagram
 - Every FK joins to a dimension row (or is an allowed null for unclosed leads)
 - Conversion %, sellers with sale, revenue = control totals
 
-## KPI definitions (draft, agree with Samir so DAX matches)
+## KPI definitions (draft, agree with Rebal so the SQL and DAX match)
 
 | KPI | Definition |
 |---|---|

@@ -1,6 +1,6 @@
 # Cleaned data
 
-Output of the Clean stage (owner: TBD). Empty until the cleaning pipeline runs.
+Output of the Clean stage (owner: Samriti). Empty until the cleaning pipeline runs.
 
 | File | Grain |
 |---|---|

@@ -11,9 +11,9 @@ Internal working plan. The public overview is in the [README](../README.md). The
 | Stage | Folder | Owner | Output |
 |---|---|---|---|
 | Collect | `data/raw/`, `scripts/` | Samir | Raw data downloaded, sources and first checks documented |
-| Clean + validate | `Clean/` → `data/cleaned/` | TBD | Cleaned funnel + order tables, data dictionary, control totals |
-| Model | `Model/` | TBD | Star schema (DuckDB), reconciliation checks |
-| Analyze | `Analyze/` | TBD | SQL analyses for the six questions, findings |
+| Clean + validate | `Clean/` → `data/cleaned/` | Samriti | Cleaned funnel + order tables, data dictionary, control totals |
+| Model | `Model/` | Samir | Star schema (DuckDB), reconciliation checks |
+| Analyze | `Analyze/` | Rebal | SQL analyses for the six questions, findings |
 | Act | `Business Act/` | Samir | 6-page Power BI dashboard + report |
 
 Nobody repeats their last role (SupplyChainIQ: Samir cleaned, Samriti modelled, Rebal built Power BI). **Shared by everyone:** data-quality decisions, code review, QA, README, business recommendations, final demo.
@@ -32,15 +32,16 @@ FunnelIQ/
 ├── README.md                 public overview + key findings (filled at release)
 ├── docs/
 │   ├── project_idea.md       original pitch document
-│   └── PROJECT_PLAN.md       this file
+│   ├── PROJECT_PLAN.md       this file
+│   └── POST_TIMELINE.md      LinkedIn post dates and posting times
 ├── PitchDeck/                team pitch deck (+ meeting notes)
 ├── data/                     Samir: collection
 │   ├── README.md             sources, files, row counts, join path
 │   ├── raw/                  downloaded CSVs (gitignored)
 │   └── cleaned/              Clean stage output + control_totals.json
-├── Clean/                    TBD: profiling, rules, pipeline, validation
-├── Model/                    TBD: star schema SQL, checks, exported tables
-├── Analyze/                  TBD: SQL per question, findings.md
+├── Clean/                    Samriti: profiling, rules, pipeline, validation
+├── Model/                    Samir: star schema SQL, checks, exported tables
+├── Analyze/                  Rebal: SQL per question, findings.md
 └── Business Act/             Samir: Power BI file, report, screenshots
 ```
 
@@ -66,28 +67,31 @@ Found while downloading (2026-10-30). The team should agree on these at the kick
 3. **Data windows don't line up.** Leads: Jun 2017 – May 2018. Deals won: Dec 2017 – Nov 2018. Orders effectively stop in **Aug 2018** (Sep–Oct 2018 have 20 orders). A seller who closed in Oct 2018 never had a chance to sell. Q05 needs an observation-window rule (like the low-coverage flag in SupplyChainIQ).
 4. **`declared_monthly_revenue` is 0 for 797 of 842 deals.** It can't be used as deal value. Revenue comes from real orders only.
 
-## Execution plan (4–6 weeks)
+## Execution plan (6 weeks + holiday break)
 
-| Week | Focus | Deliverable | Posts |
-|---|---|---|---|
-| 1 | Charter, KPIs, decisions above | This plan, data dictionary draft | 0–1 |
-| 2 | Clean + validate | Cleaning rules, cleaned tables, control totals | 2–3 |
-| 3 | Model | Star schema + reconciliation | 4 |
-| 4 | Analyze | Funnel, speed, channel, rep and after-deal SQL, findings | 5–6 |
-| 5 | Power BI + QA | Dashboard MVP, totals reconciled | 7 |
-| 6 | Release | README findings, recommendations, demo | 8a–c |
+Starts the week of **Dec 14, 2026**. Post dates and times: [POST_TIMELINE.md](POST_TIMELINE.md).
+
+| Week | Dates | Focus | Owner | Deliverable | Posts |
+|---|---|---|---|---|---|
+| 1 | Dec 14 – 18 | Charter, KPIs, decisions above | All | This plan, data dictionary draft | 3 teasers (Dec 15–17) |
+| — | Dec 21 – Jan 3 | Holiday break (cleaning can start) | Samriti | | none |
+| 2 | Jan 4 – 8 | Clean + validate, merged by **Wed Jan 6** | Samriti | Cleaning rules, cleaned tables, control totals | 1 (Jan 5), 2 (Jan 7) |
+| 3 | Jan 11 – 15 | Model, merged by **Wed Jan 13** | Samir | Star schema + reconciliation | 3 (Jan 12), 4 (Jan 14) |
+| 4 | Jan 18 – 22 | Analyze, merged by **Mon Jan 18** (Rebal starts on the v0 model in week 3) | Rebal | Funnel, speed, channel, rep and after-deal SQL, findings | 5 (Jan 19), 6 (Jan 21) |
+| 5 | Jan 25 – 29 | Power BI + QA | Samir | Dashboard MVP, totals reconciled | sneak peek (Jan 27) |
+| 6 | Feb 1 – 5 | Release | All | README findings, recommendations, demo | 7 (Feb 2), finals (Feb 4) |
 
 ## Team rhythm
 
 - 30-min weekly sync
 - GitHub board: Backlog → Ready → In Progress → Review → Done
 - Feature branches + pull requests; each stage merge reviewed by one other person
-- One LinkedIn post per step (drafts live in the `linkedin-posts` repo, folder `sales funnel analysis/`)
+- One LinkedIn post per step (drafts live in the `linkedin-posts` repo, folder `FunnelIQ/`; dates in [POST_TIMELINE.md](POST_TIMELINE.md))
 
 ## Team decisions (to confirm at kickoff)
 
 - [ ] Dataset A confirmed
-- [ ] Assign Clean and Model + SQL owners (Samriti, Rebal)
+- [x] Owners: Samriti cleans, Samir models, Rebal runs the SQL analysis
 - [ ] **No rows are deleted.** Problems get flag columns, the team agrees which KPIs filter them.
 - [ ] Revenue definition: `price` (item revenue to the seller) vs `price + freight_value` vs `payment_value`
 - [ ] Observation window for "did the seller sell?" (e.g. sellers need ≥ 60 days of order data after `won_date`)

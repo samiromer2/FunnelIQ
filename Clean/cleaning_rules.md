@@ -1,6 +1,6 @@
 # Cleaning rules — proposed
 
-**Status:** proposed from first checks on the raw data (2026-10-30). The Clean owner (TBD) owns these: confirm in profiling, change anything, fill "rows affected" when implemented.
+**Status:** proposed from first checks on the raw data (2026-10-30). Samriti owns these: confirm in profiling, change anything, fill "rows affected" when implemented.
 
 Every rule: evidence → action → rows affected. **No rows are deleted.**
 
