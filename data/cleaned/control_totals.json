@@ -1,0 +1,11 @@
+{
+  "leads": 8000,
+  "closed_deals": 842,
+  "lead_to_deal_pct": 10.52,
+  "sellers_with_sale": 379,
+  "order_items_closed_sellers": 5044,
+  "revenue_all": 676851.48,
+  "revenue_excl_canceled": 674005.39,
+  "observable_deals": 748,
+  "observable_deals_with_sale": 373
+}
