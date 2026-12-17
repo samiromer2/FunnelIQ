@@ -68,7 +68,10 @@ def clean_items(items, orders, products, translation, closed_sellers):
                   on="order_id", how="left", validate="many_to_one")
     df = df.merge(prod[["product_id", "product_category_name_english"]],
                   on="product_id", how="left", validate="many_to_one")
-    df["revenue"] = df["price"]  # R11: team decision, change here
+    # R11: keep both revenue options as their own columns
+    df["revenue_price"] = df["price"]
+    df["revenue_with_freight"] = df["price"] + df["freight_value"]
+    df["revenue"] = df["revenue_price"]  # default for KPIs until the team decides
     return df, orders
 
 def add_sales_columns(leads_df, items_df, orders):

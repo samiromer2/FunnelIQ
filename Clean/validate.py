@@ -33,6 +33,7 @@ totals = {
     "order_items_closed_sellers": len(items),
     "revenue_all": round(float(items["revenue"].sum()), 2),
     "revenue_excl_canceled": round(float(ok_items["revenue"].sum()), 2),
+    "revenue_with_freight_excl_canceled": round(float(ok_items["revenue_with_freight"].sum()), 2),
     "observable_deals": len(obs),
     "observable_deals_with_sale": int(obs["has_sale"].sum()),
 }
