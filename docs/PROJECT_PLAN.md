@@ -73,13 +73,14 @@ Starts the week of **Dec 14, 2026**. Post dates and times: [POST_TIMELINE.md](PO
 
 | Week | Dates | Focus | Owner | Deliverable | Posts |
 |---|---|---|---|---|---|
-| 1 | Dec 14 – 18 | Charter, KPIs, decisions above | All | This plan, data dictionary draft | 3 teasers (Dec 15–17) |
+| 1 | Dec 14 – 18 | Charter, KPIs, decisions above | All | This plan, data dictionary draft | none (3 teaser pictures made) |
 | — | Dec 21 – Jan 3 | Holiday break (cleaning can start) | Samriti | | none |
-| 2 | Jan 4 – 8 | Clean + validate, merged by **Wed Jan 6** | Samriti | Cleaning rules, cleaned tables, control totals | 1 (Jan 5), 2 (Jan 7) |
-| 3 | Jan 11 – 15 | Model, merged by **Wed Jan 13** | Samir | Star schema + reconciliation | 3 (Jan 12), 4 (Jan 14) |
-| 4 | Jan 18 – 22 | Analyze, merged by **Mon Jan 18** (Rebal starts on the v0 model in week 3) | Rebal | Funnel, speed, channel, rep and after-deal SQL, findings | 5 (Jan 19), 6 (Jan 21) |
-| 5 | Jan 25 – 29 | Power BI + QA | Samir | Dashboard MVP, totals reconciled | sneak peek (Jan 27) |
-| 6 | Feb 1 – 5 | Release | All | README findings, recommendations, demo | 7 (Feb 2), finals (Feb 4) |
+| 2 | Jan 4 – 8 | Clean + validate, merged by **Wed Jan 13** | Samriti | Cleaning rules, cleaned tables, control totals | 3 teasers (Jan 5–7) |
+| 3 | Jan 11 – 15 | Model, merged by **Wed Jan 20** | Samir | Star schema + reconciliation | 1 (Jan 12), 2 (Jan 14) |
+| 4 | Jan 18 – 22 | Analyze, merged by **Mon Jan 25** (Rebal starts on the v0 model in week 3) | Rebal | Funnel, speed, channel, rep and after-deal SQL, findings | 3 (Jan 19), 4 (Jan 21) |
+| 5 | Jan 25 – 29 | Power BI + QA, MVP by **Tue Feb 2** | Samir | Dashboard MVP, totals reconciled | 5 (Jan 26), 6 (Jan 28) |
+| 6 | Feb 1 – 5 | Release, merged by **Mon Feb 8** | All | README findings, recommendations, demo | sneak peek (Feb 3) |
+| — | Feb 8 – 12 | Posts only | All | | 7 (Feb 9), finals (Feb 11) |
 
 ## Team rhythm
 

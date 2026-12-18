@@ -39,4 +39,4 @@ Rule IDs refer to [cleaning_rules.md](cleaning_rules.md).
 - [ ] `cleaning_report.md`
 - [ ] `Model/handoff_plan.md` (what Samir receives, things to know before SQL)
 - [ ] PR for review
-- [ ] LinkedIn posts 2 and 3 (Jan 7 and Jan 12, see `docs/POST_TIMELINE.md`); merge by **Wed Jan 6**
+- [ ] LinkedIn posts 2 and 3 (Jan 14 and Jan 19, see `docs/POST_TIMELINE.md`); merge by **Wed Jan 13**

@@ -2,25 +2,26 @@
 
 The post line from the pitch deck (slide 10), with real dates and times. Drafts live in the `linkedin-posts` repo, folder `FunnelIQ/`.
 
-**Starts:** week of **Dec 14, 2026** · **Ends:** Feb 4, 2027 · **Time zone:** Eastern (ET)
+**First post:** **Tue Jan 5, 2027** · **Last post:** Thu Feb 11, 2027 · **Time zone:** Eastern (ET)
+
+**Moved on Dec 17, 2026:** the first teaser dates (Dec 15–17) passed, so the teasers now open the first full week after the holidays and everything after them moved one week later. The three teaser pictures are done (`post0a/b/c-picture.png` in `linkedin-posts/FunnelIQ/`).
 
 ## The timeline
 
-| Week | Date | Time (ET) | # | Post | Account | Picture |
+| Post week | Date | Time (ET) | # | Post | Account | Picture |
 |---|---|---|---|---|---|---|
-| 1 | **Tue Dec 15** | 8:30 | 0a | Teaser: our funnel doesn't stop at "deal closed" | Samir | Pitch slide 4, the funnel with the amber "after the deal" part |
-| 1 | **Wed Dec 16** | 8:30 | 0b | Teaser: the data before cleaning | Samriti | Raw data screenshot (Portuguese categories, the empty revenue column) |
-| 1 | **Thu Dec 17** | 8:30 | 0c | Teaser: six questions we'll answer | Rebal | Pitch slide 6, the six questions |
-| — | Dec 21 – Jan 3 | | | **Holiday break, no posts** | | |
-| 2 | **Tue Jan 5** | 8:30 | 1 | Kickoff: the question and the data | Samir | Funnel diagram: lead → deal → first sale → revenue |
-| 2 | **Thu Jan 7** | 8:30 | 2 | Cleaning a funnel across 2 datasets | Samriti | Before/after table |
-| 3 | **Tue Jan 12** | 8:30 | 3 | The sellers who "never sold" | Samriti | Deals won vs orders per month, Aug 2018 cut-off marked |
-| 3 | **Thu Jan 14** | 8:30 | 4 | A funnel isn't one table | Samir | Star-schema diagram |
-| 4 | **Tue Jan 19** | 8:30 | 5 | Where leads drop off, and does speed matter | Rebal | Funnel bar chart with drop-off % |
-| 4 | **Thu Jan 21** | 8:30 | 6 | Most deals ≠ best rep | Rebal | Rep table: deals vs activation % |
-| 5 | **Wed Jan 27** | 8:30 | T | Dashboard sneak peek (QA week) | Samir, reposted by Samriti and Rebal at 12:00 | Screenshot of the Funnel Overview page |
-| 6 | **Tue Feb 2** | 8:30 | 7 | Six pages, one question each | Samir | Dashboard GIF |
-| 6 | **Thu Feb 4** | 8:30 / 8:45 / 9:00 | 8a–c | Final posts | Samir / Samriti / Rebal | Each person's pick |
+| 1 | **Tue Jan 5** | 8:30 | 0a | Teaser: our funnel doesn't stop at "deal closed" | Samir | ✅ `post0a-picture.png`: 8,000 leads → 842 deals → ? → ? |
+| 1 | **Wed Jan 6** | 8:30 | 0b | Teaser: the data before cleaning | Samriti | ✅ `post0b-picture.png`: 797 of 842 revenue values are 0, Portuguese categories |
+| 1 | **Thu Jan 7** | 8:30 | 0c | Teaser: six questions we'll answer | Rebal | ✅ `post0c-picture.png`: the six questions |
+| 2 | **Tue Jan 12** | 8:30 | 1 | Kickoff: the question and the data | Samir | Funnel diagram: lead → deal → first sale → revenue |
+| 2 | **Thu Jan 14** | 8:30 | 2 | Cleaning a funnel across 2 datasets | Samriti | Before/after table |
+| 3 | **Tue Jan 19** | 8:30 | 3 | The sellers who "never sold" | Samriti | Deals won vs orders per month, Aug 2018 cut-off marked |
+| 3 | **Thu Jan 21** | 8:30 | 4 | A funnel isn't one table | Samir | Star-schema diagram |
+| 4 | **Tue Jan 26** | 8:30 | 5 | Where leads drop off, and does speed matter | Rebal | Funnel bar chart with drop-off % |
+| 4 | **Thu Jan 28** | 8:30 | 6 | Most deals ≠ best rep | Rebal | Rep table: deals vs activation % |
+| 5 | **Wed Feb 3** | 8:30 | T | Dashboard sneak peek (QA week) | Samir, reposted by Samriti and Rebal at 12:00 | Screenshot of the Funnel Overview page |
+| 6 | **Tue Feb 9** | 8:30 | 7 | Six pages, one question each | Samir | Dashboard GIF |
+| 6 | **Thu Feb 11** | 8:30 / 8:45 / 9:00 | 8a–c | Final posts | Samir / Samriti / Rebal | Each person's pick |
 
 **Count:** 13 posts on 11 days. Each account: Samir 6 (teaser, kickoff, model, sneak peek, dashboard, final), Samriti 4 (teaser, two cleaning posts, final), Rebal 4 (teaser, two analysis posts, final), plus the two reposts of the sneak peek.
 
@@ -30,11 +31,11 @@ A post goes out only when its numbers are merged into `main`.
 
 | Stage | Owner | Merged by | Needed for |
 |---|---|---|---|
-| Clean + control totals | Samriti | Wed Jan 6 | Posts 2–3 |
-| Star schema + reconciliation | Samir | Wed Jan 13 | Post 4 |
-| SQL analysis q01–q11 | Rebal | Mon Jan 18 | Posts 5–6 |
-| Power BI MVP | Samir | Tue Jan 26 | Sneak peek |
-| Dashboard + README findings | All | Mon Feb 1 | Posts 7–8 |
+| Clean + control totals | Samriti | Wed Jan 13 | Posts 2–3 |
+| Star schema + reconciliation | Samir | Wed Jan 20 | Post 4 |
+| SQL analysis q01–q11 | Rebal | Mon Jan 25 | Posts 5–6 |
+| Power BI MVP | Samir | Tue Feb 2 | Sneak peek |
+| Dashboard + README findings | All | Mon Feb 8 | Posts 7–8 |
 
 **If a stage slips, its posts move to the next Tuesday or Thursday slot.** Never post a draft with `[placeholders]` to stay on schedule.
 
@@ -46,7 +47,7 @@ These are common patterns from social-media timing studies and LinkedIn's own gu
 
 **Time: 8:30 ET.** Early in the workday, when people check LinkedIn before meetings. Most of our network (recruiters and analysts in Canada and the US East) is on Eastern time, so the post is fresh when they open the app.
 
-**No posts Dec 21 – Jan 3.** Many people are off, so a post would reach fewer of them. The teasers go out the week before, and the kickoff opens the first full week back, when people are catching up.
+**Nothing over the holidays; start Jan 5.** Many people are off from Dec 21 to Jan 1, so a post would reach fewer of them. The teasers open the first full week back, when people are catching up on LinkedIn, and the kickoff follows the week after.
 
 **The teasers are one day apart (Tue / Wed / Thu), not all on one day.** Each account gets its own day, the other two can comment on it, and the project shows up in people's feeds three days running instead of once.
 
@@ -65,5 +66,5 @@ These are common patterns from social-media timing studies and LinkedIn's own gu
 - [ ] Numbers checked against the repo (no `[placeholders]` left)
 - [ ] Picture made and readable on a phone
 - [ ] The other two know the time and will comment in the first hour
-- [ ] Repo link ready for the first comment (the repo must be public before Jan 5)
+- [ ] Repo link ready for the first comment (the repo must be public before Jan 12)
 - [ ] After posting: rename the draft to `done-…` in `linkedin-posts`

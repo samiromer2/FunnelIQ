@@ -56,4 +56,4 @@ Get the data: `python scripts/download_data.py`
 - [ ] Project name
 - [x] Roles: Samir collection + model + Power BI, Samriti cleaning, Rebal SQL analysis
 - [x] Start date: week of Dec 14, 2026
-- [x] Teaser LinkedIn posts: one from each of our accounts, Dec 15–17 ([timeline](docs/POST_TIMELINE.md))
+- [x] Teaser LinkedIn posts: one from each of our accounts, Jan 5–7 ([timeline](docs/POST_TIMELINE.md))
