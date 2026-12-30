@@ -19,7 +19,7 @@ Two principles: **no rows are deleted** (problems get `is_*` flags), and **two t
 
 | Finding | Why it matters | What we did |
 |---|---|---|
-| Orders drop from 6,512 in Aug 2018 to 16 in Sep and 4 in Oct, but 50 deals closed Sep–Nov 2018 | Those sellers had no chance to show a sale; calling them "never sold" would be wrong | R09: `days_observable` + `is_observable` (≥ 90 days, team decision). 748 of 842 deals are observable |
+| Orders drop from 6,512 in Aug 2018 to 16 in Sep and 4 in Oct, but 50 deals closed Sep–Nov 2018 | Those sellers had no chance to show a sale; calling them "never sold" would be wrong | R09: `days_observable` + `is_observable` (≥ 90 days, measured to 2018-08-31). 667 of 842 deals are observable |
 | 797 of 842 deals declare a monthly revenue of exactly 0 | 0 means "not answered", not zero revenue | R04: treated as missing and flagged; never used as deal value |
 | Product categories are in Portuguese; 2 have no translation; 610 products have no category | Category charts would be unreadable or incomplete | R08: translated, 2 added by hand, empty → `unknown` |
 | 1 deal closed 2 days before first contact | Impossible date order | R03: flagged `is_invalid_close_time`, kept |
@@ -51,11 +51,11 @@ Two principles: **no rows are deleted** (problems get `is_*` flags), and **two t
 | Closed sellers with a real sale | 379 of 842 |
 | Revenue, price only (excl. canceled) | 674,005.39 |
 | Revenue with freight (excl. canceled) | 772,816.77 |
-| Observable deals (≥ 90 days) with a sale | 373 of 748 |
+| Observable deals (≥ 90 days) with a sale | 345 of 667 |
 
 ## Limits
 
-- Order data ends in Oct 2018, so late deals can't be judged (handled by R09).
+- Order data effectively ends in Aug 2018 (last order 2018-10-17, but only 20 orders after August), so late deals can't be judged (handled by R09).
 - Reps are only recorded on closed deals, so there is no rep win rate.
 - `declared_monthly_revenue` and the sparse columns are not used for analysis.
 - `payment_value` (payments table) is not included in V1.

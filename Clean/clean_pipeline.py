@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 OUT = ROOT / "data" / "cleaned"
 OBSERVE_DAYS = 90  # R09: team decision at kickoff, change here
+ORDER_DATA_END = pd.Timestamp("2018-08-31")  # R09: orders effectively stop after Aug 2018
 
 def load():
     mf, ec = RAW / "marketing_funnel", RAW / "ecommerce"
@@ -75,14 +76,13 @@ def clean_items(items, orders, products, translation, closed_sellers):
     return df, orders
 
 def add_sales_columns(leads_df, items_df, orders):
-    last_order = orders["order_purchase_timestamp"].max().normalize()
     sold = items_df[~items_df["is_canceled"]]
     first_sale = sold.groupby("seller_id")["order_purchase_timestamp"].min().dt.normalize().rename("first_sale_date")
     df = leads_df.merge(first_sale, on="seller_id", how="left")
     df["has_sale"] = df["first_sale_date"].notna()
     df["days_to_first_sale"] = (df["first_sale_date"] - df["won_date"]).dt.days
     # R09: observation window
-    df["days_observable"] = (last_order - df["won_date"]).dt.days
+    df["days_observable"] = (ORDER_DATA_END - df["won_date"]).dt.days
     df["is_observable"] = df["days_observable"].ge(OBSERVE_DAYS)
     return df
 

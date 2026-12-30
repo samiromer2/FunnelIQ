@@ -34,8 +34,8 @@ Flags are True/False. **No rows are deleted**: filter on the flags instead.
 | `first_sale_date` | date | Seller's first non-canceled order | derived |
 | `has_sale` | flag | Seller has ≥ 1 non-canceled order item (379) | derived |
 | `days_to_first_sale` | number | `first_sale_date − won_date` (median 44) | derived |
-| `days_observable` | number | Days of order data after `won_date` (orders end 2018-10-17) | R09 |
-| `is_observable` | flag | `days_observable` ≥ 90, so "did they sell?" can be judged fairly (748 of 842) | R09 |
+| `days_observable` | number | Days of order data after `won_date` up to 2018-08-31, when order data effectively ends. Negative for the 50 deals won after that date (they are correctly not observable) | R09 |
+| `is_observable` | flag | `days_observable` ≥ 90, so "did they sell?" can be judged fairly (667 of 842) | R09 |
 
 ## `data/cleaned/order_items_clean` (.parquet + .csv)
 
@@ -71,5 +71,5 @@ Official numbers written by `Clean/validate.py`. SQL and Power BI must match the
 | `revenue_all` | 676,851.48 |
 | `revenue_excl_canceled` | 674,005.39 |
 | `revenue_with_freight_excl_canceled` | 772,816.77 |
-| `observable_deals` | 748 |
-| `observable_deals_with_sale` | 373 |
+| `observable_deals` | 667 |
+| `observable_deals_with_sale` | 345 |

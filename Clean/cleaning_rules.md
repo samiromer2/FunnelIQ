@@ -21,7 +21,7 @@ Every rule: evidence → action → rows affected. **No rows are deleted.**
 | ID | Table | Evidence | Proposed action | Rows affected | Status |
 |---|---|---|---|---|---|
 | R08 | products | Category names are in Portuguese; 2 categories (`pc_gamer`, `portateis_cozinha_e_preparadores_de_alimentos`) are missing from the translation file; 610 products have no category | Translate; add the 2 missing by hand; fill `unknown` | 2 categories + 610 products | confirmed |
-| R09 | deals × orders | Orders effectively stop in Aug 2018 (Aug: 6,512 · Sep: 16 · Oct: 4), but deals close until 2018-11-14 | Add `days_observable` (days of order data after `won_date`) and `is_observable` (≥ agreed threshold) | 50 deals closed Sep–Nov 2018 | confirmed (threshold open) |
+| R09 | deals × orders | Orders effectively stop in Aug 2018 (Aug: 6,512 · Sep: 16 · Oct: 4), but deals close until 2018-11-14 | Add `days_observable` (days of order data after `won_date`) and `is_observable` (≥ 90 days, measured to 2018-08-31) | 50 deals closed Sep–Nov 2018 | confirmed |
 | R10 | orders | Statuses include `canceled` (625) and `unavailable` (609) | Flag `is_canceled`; revenue KPIs filter it | 1,234 | confirmed |
 | R11 | order items | Revenue could be `price`, `price + freight_value` or `payment_value` | Team decision; document the choice here | — | open |
 
