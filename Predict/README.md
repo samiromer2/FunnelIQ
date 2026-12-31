@@ -4,6 +4,8 @@ Input: the star schema in `Model/output/`. Output: a score per lead and per deal
 
 The pitch deck lists lead scoring as a Phase 2 idea, so this is an add-on: nothing in V1 depends on it.
 
+**New here? Start with the [team guide](../docs/PREDICTION_GUIDE.md):** why we predict, why this method, and how to reuse it.
+
 ```bash
 pip install -r requirements.txt
 python Model/build_model.py
