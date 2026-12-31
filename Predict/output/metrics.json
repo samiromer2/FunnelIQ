@@ -1,0 +1,34 @@
+{
+  "lead_to_deal": {
+    "train_rows": 3343,
+    "test_rows": 2655,
+    "actual_rate_pct": 10.5,
+    "auc": 0.694,
+    "auc_95_range": [
+      0.663,
+      0.725
+    ],
+    "accuracy_pct": 89.5,
+    "accuracy_always_same_answer_pct": 89.5,
+    "top20_rate_pct": 21.4,
+    "top20_share_of_successes_pct": 40.6,
+    "predicted_successes": 307.1,
+    "actual_successes": 280
+  },
+  "deal_to_sale": {
+    "train_rows": 333,
+    "test_rows": 331,
+    "actual_rate_pct": 45.9,
+    "auc": 0.665,
+    "auc_95_range": [
+      0.609,
+      0.724
+    ],
+    "accuracy_pct": 62.2,
+    "accuracy_always_same_answer_pct": 54.1,
+    "top20_rate_pct": 65.2,
+    "top20_share_of_successes_pct": 28.3,
+    "predicted_successes": 138.9,
+    "actual_successes": 152
+  }
+}
